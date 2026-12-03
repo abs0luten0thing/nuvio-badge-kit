@@ -12,7 +12,7 @@
    "name": "Resolution",
    "color": "#00000000",
    "borderColor": "#00000000",
-   "isExpanded": true
+   "isExpanded": false
   },
   {
    "id": "hdr",
