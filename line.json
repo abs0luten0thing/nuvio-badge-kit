@@ -47,14 +47,14 @@
    "name": "Source",
    "color": "#00000000",
    "borderColor": "#00000000",
-   "isExpanded": true
+   "isExpanded": false
   },
   {
    "id": "codec",
    "name": "Video Codec",
    "color": "#00000000",
    "borderColor": "#00000000",
-   "isExpanded": true
+   "isExpanded": false
   },
   {
    "id": "subtitles",
@@ -75,7 +75,7 @@
    "name": "Streaming Service",
    "color": "#00000000",
    "borderColor": "#00000000",
-   "isExpanded": true
+   "isExpanded": false
   },
   {
    "id": "flags",
@@ -96,7 +96,7 @@
    "name": "Container",
    "color": "#00000000",
    "borderColor": "#00000000",
-   "isExpanded": true
+   "isExpanded": false
   },
   {
    "id": "language",
@@ -117,7 +117,7 @@
    "borderColor": "#00000000",
    "textColor": "#00000000",
    "tagStyle": "filled and bordered",
-   "isEnabled": true,
+   "isEnabled": false,
    "type": "filter"
   },
   {
@@ -130,7 +130,7 @@
    "borderColor": "#00000000",
    "textColor": "#00000000",
    "tagStyle": "filled and bordered",
-   "isEnabled": true,
+   "isEnabled": false,
    "type": "filter"
   },
   {
@@ -143,7 +143,7 @@
    "borderColor": "#00000000",
    "textColor": "#00000000",
    "tagStyle": "filled and bordered",
-   "isEnabled": true,
+   "isEnabled": false,
    "type": "filter"
   },
   {
@@ -156,7 +156,7 @@
    "borderColor": "#00000000",
    "textColor": "#00000000",
    "tagStyle": "filled and bordered",
-   "isEnabled": true,
+   "isEnabled": false,
    "type": "filter"
   },
   {
@@ -182,7 +182,7 @@
    "borderColor": "#00000000",
    "textColor": "#00000000",
    "tagStyle": "filled and bordered",
-   "isEnabled": true,
+   "isEnabled": false,
    "type": "filter"
   },
   {
@@ -195,7 +195,7 @@
    "borderColor": "#00000000",
    "textColor": "#00000000",
    "tagStyle": "filled and bordered",
-   "isEnabled": true,
+   "isEnabled": false,
    "type": "filter"
   },
   {
@@ -312,7 +312,7 @@
    "borderColor": "#00000000",
    "textColor": "#00000000",
    "tagStyle": "filled and bordered",
-   "isEnabled": true,
+   "isEnabled": false,
    "type": "filter"
   },
   {
@@ -325,7 +325,7 @@
    "borderColor": "#00000000",
    "textColor": "#00000000",
    "tagStyle": "filled and bordered",
-   "isEnabled": true,
+   "isEnabled": false,
    "type": "filter"
   },
   {
